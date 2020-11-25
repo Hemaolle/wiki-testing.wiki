@@ -1,0 +1,4 @@
+# Test sidebar
+
+- [[Home]]
+- [[Page 2]]
