@@ -1,4 +1,4 @@
 # Test sidebar
 
-- [Home](https://github.com/Hemaolle/wiki-testing/wiki)
+- [Home](wiki)
 - [Page 2](Page-2)
