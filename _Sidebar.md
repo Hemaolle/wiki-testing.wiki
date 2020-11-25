@@ -1,4 +1,4 @@
 # Test sidebar
 
-- [Home](wiki)
+- [Home](/)
 - [Page 2](Page-2)
